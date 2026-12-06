@@ -27,10 +27,13 @@
 | Hotel | Estrelas | Bairro | Café da manhã | Total 4 noites | Nota |
 |---|---|---:|---|---:|---|
 | [Monte Pascoal Praia Hotel][h_monte_pascoa] | 4 | Barra | Incluído | **4.960,00** | 4,6/5 |
+| [Sol Victoria Marina][h_sol_victoria] | 3 | Barra | Incluído | **1.916,00** | 3,9/5 |
 | [Grande Hotel da Barra][h_grande_barra] | 4 | Barra | Incluído | **1.684,00** | 4,3/5 |
 | [Rede Andrade Barra Hotel][h_barra_andrade] | 4 | Barra | Incluído | **1.500,00** | 3,5/5 |
 | [Fiesta Bahia Hotel][h_fiesta] | 5 | Pituba | Incluído | **1.372,00** | 4,5/5 |
 | [Marano][h_marano] | 4 | Pituba | Incluído | **1.248,00** | 4,1/5 |
+| [Rede Andrade Bahia][h_rede_bahia] | 3 | Pituba | Incluído | **952,00** | 4,1/5 |
+| [Hotel Golden Park Salvador][h_golden_park] | 3 | Pituba | Incluído | **928,00** | 4,2/5 |
 | [Rede Andrade Riviera Hotel][h_riviera] | 4 | Pituba/Rio Vermelho | Incluído | **632,00** | 3,4/5 |
 
 ### Airbnb com piscina
@@ -51,6 +54,9 @@
 [h_fiesta]: https://www.google.com/travel/hotels/Salvador?q=Fiesta%20Bahia%20Hotel&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
 [h_marano]: https://www.google.com/travel/hotels/Salvador?q=Marano%20Hotel%20Salvador&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
 [h_riviera]: https://www.google.com/travel/hotels/Salvador?q=Rede%20Andrade%20Riviera%20Hotel&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
+[h_sol_victoria]: https://www.google.com/travel/hotels/Salvador?q=Sol%20Victoria%20Marina&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
+[h_rede_bahia]: https://www.google.com/travel/hotels/Salvador?q=Rede%20Andrade%20Bahia&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
+[h_golden_park]: https://www.google.com/travel/hotels/Salvador?q=Hotel%20Golden%20Park%20Salvador&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
 [a_muxarabis]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Apartamento%20com%20vista%20panor%C3%A2mica%20Muxarabis%20402&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&amenities%5B%5D=7&currency=BRL
 [a_alto_luxo]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Apartamento%20de%20Alto%20Luxo%20Vista%20Mar%20Cloc%20Marina&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&amenities%5B%5D=7&currency=BRL
 [a_piscina_privativa]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Ap%20com%20piscina%20privativa%20no%20Cloc%20Residence&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&amenities%5B%5D=7&currency=BRL
