@@ -1,5 +1,3 @@
-# Hospedagens em Salvador — 23 a 27/01/2027 (4 noites)
-
 **Hóspedes:** 2 adultos + 1 criança (8 anos) · **Período:** 23/01 a 27/01/2027 · **Foco:** Centro Histórico, Barra e Pituba · **Consulta de hotéis:** 06/12/2026 · **Airbnb:** 29/10/2026
 
 ## Premissas
