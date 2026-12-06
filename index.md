@@ -12,8 +12,6 @@
 
 | Anúncio | Localização | Quartos/camas | Total 4 noites | Nota |
 |---|---|---|---:|---|
-| [Apartamento com vista panorâmica — Muxarabis 402][a_muxarabis] | Centro Histórico | 1 quarto, 2 camas | **5.616,00** | — |
-| [Apartamento de Alto Luxo / Vista Mar / Cloc Marina][a_alto_luxo] | Centro | 1 quarto, 2 camas | **5.460,00** | 4,83 (12) |
 | [Ap com piscina privativa no Cloc Residence][a_piscina_privativa] | Centro | 1 quarto, 2 camas | **3.520,00** | Novo |
 | [Amplo Quarto e Sala Vista Baía de Todos os Santos][a_amplo_vista] | Centro | 1 quarto, 2 camas | **2.739,00** | 4,94 (126) |
 | [Apartamento no Centro Histórico com piscina][a_apt_hist_piscina] | Centro Histórico | 1 quarto, 2 camas | **2.136,00** | 5,0 (8) |
@@ -26,7 +24,6 @@
 
 | Hotel | Estrelas | Bairro | Café da manhã | Total 4 noites | Nota |
 |---|---|---:|---|---:|---|
-| [Monte Pascoal Praia Hotel][h_monte_pascoa] | 4 | Barra | Incluído | **4.960,00** | 4,6/5 |
 | [Sol Victoria Marina][h_sol_victoria] | 3 | Barra | Incluído | **1.916,00** | 3,9/5 |
 | [Grande Hotel da Barra][h_grande_barra] | 4 | Barra | Incluído | **1.684,00** | 4,3/5 |
 | [Rede Andrade Barra Hotel][h_barra_andrade] | 4 | Barra | Incluído | **1.500,00** | 3,5/5 |
@@ -48,7 +45,7 @@
 | [Apartamento perfeito pra você][a_perfeito] | Pituba/Costa Azul | 1 quarto, 2 camas | **611,00** | 4,86 (66) |
 
 [h_mangueira]: https://www.google.com/travel/hotels/Salvador?q=Pousada%20da%20Mangueira&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
-[h_monte_pascoa]: https://www.google.com/travel/hotels/Salvador?q=Monte%20Pascoal%20Praia%20Hotel&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
+
 [h_grande_barra]: https://www.google.com/travel/hotels/Salvador?q=Grande%20Hotel%20da%20Barra&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
 [h_barra_andrade]: https://www.google.com/travel/hotels/Salvador?q=Rede%20Andrade%20Barra%20Hotel&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
 [h_fiesta]: https://www.google.com/travel/hotels/Salvador?q=Fiesta%20Bahia%20Hotel&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
@@ -57,8 +54,7 @@
 [h_sol_victoria]: https://www.google.com/travel/hotels/Salvador?q=Sol%20Victoria%20Marina&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
 [h_rede_bahia]: https://www.google.com/travel/hotels/Salvador?q=Rede%20Andrade%20Bahia&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
 [h_golden_park]: https://www.google.com/travel/hotels/Salvador?q=Hotel%20Golden%20Park%20Salvador&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&ages=8&curr=BRL
-[a_muxarabis]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Apartamento%20com%20vista%20panor%C3%A2mica%20Muxarabis%20402&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&amenities%5B%5D=7&currency=BRL
-[a_alto_luxo]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Apartamento%20de%20Alto%20Luxo%20Vista%20Mar%20Cloc%20Marina&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&amenities%5B%5D=7&currency=BRL
+
 [a_piscina_privativa]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Ap%20com%20piscina%20privativa%20no%20Cloc%20Residence&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&amenities%5B%5D=7&currency=BRL
 [a_amplo_vista]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Amplo%20Quarto%20e%20Sala%20Vista%20Ba%C3%ADa%20de%20Todos%20os%20Santos&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&amenities%5B%5D=7&currency=BRL
 [a_apt_hist_piscina]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Apartamento%20no%20Centro%20Hist%C3%B3rico%20com%20piscina&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&amenities%5B%5D=7&currency=BRL
