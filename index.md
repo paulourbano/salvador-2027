@@ -1,10 +1,10 @@
-**Hóspedes:** 2 adultos + 1 criança (8 anos) · **Período:** 23/01 a 27/01/2027 · **Foco:** Centro Histórico, Barra e Pituba · **Consulta de hotéis:** 06/12/2026 · **Airbnb:** 29/10/2026
+**Hóspedes:** 2 adultos + 1 criança (8 anos) · **Período:** 23/01 a 27/01/2027 · **Foco:** Centro Histórico, Barra e Pituba · **Consulta de hotéis:** 06/12/2026 · **Airbnb:** 06/12/2026
 
 ## Premissas
 
 - Foram consideradas opções de **hotéis de 3 ou 4 estrelas** e **apartamentos inteiros no Airbnb**.
 - A prioridade é proximidade das atrações históricas do Centro de Salvador.
-- Valores de hotéis foram atualizados em **06/12/2026** no Google Hotéis; valores do Airbnb são de consulta anterior, em 29/10/2026, e correspondem a totais para as datas e para 3 hóspedes.
+- Valores de hotéis e Airbnb atualizados em **06/12/2026**; os totais correspondem às datas e a 3 hóspedes.
 - Confirmar disponibilidade, café da manhã, capacidade para 3 hóspedes e taxas antes de reservar.
 
 ## Hotéis 3–4 estrelas na região histórica
@@ -26,11 +26,13 @@ Não foram encontradas opções **4 estrelas** com tarifa competitiva e boa loca
 
 | Anúncio | Localização | Nota | Quartos/camas | Total 4 noites | Observação |
 |---|---|---:|---|---:|---|
-| [**Ótimo studio no Pelourinho**][a_otimo] | Pelourinho | 4,69 (124) | 1 quarto, 2 camas | **960,00** | Melhor opção econômica |
-| [**Próximo Pelourinho, Sto. Antônio e Fonte Nova**][a_proximo] | Centro | 5,0 (42) | 2 quartos, 2 camas | **1.350,00** | Boa opção para família |
-| [Apê no Centro Histórico e Cultural de Salvador][a_ape_centro] | Centro Histórico | 4,93 (15) | 1 quarto, 2 camas | 1.372,00 | Boa avaliação |
-| [Aconchegante apartamento no centro histórico][a_aconchegante] | Centro Histórico | 4,87 (70) | 2 quartos, 3 camas | 1.689,00 | Espaço extra para a família |
-| [Studio em casarão de época — 2 quartos, 6 hóspedes][a_studio_casarao] | Pelourinho | 4,91 (135) | 2 quartos, 3 camas | 3.723,00 | Opção mais espaçosa e cara |
+| [**Apartamento para 3 perto da 1ª rua do Brasil**][a_apt3_brasil] | Centro | 4,84 (57) | 2 quartos, 4 camas | **720,00** | Melhor custo-benefício |
+| [**Recanto da Harmonia C histórico**][a_recanto] | Centro Histórico | 4,95 (39) | 1 quarto, 2 camas | **825,00** | Boa avaliação |
+| [Lindíssima vista da Baía Todos Santos 1202][a_lindissima] | Centro | 4,93 (43) | 1 quarto, 2 camas | 872,00 | Vista da Baía |
+| [Apto Novo: Próx. Fonte Nova e Hospital Sta. Izabel][a_fonte_nova] | Centro | Novo | 2 quartos, 5 camas | 880,00 | Espaço para família |
+| [Ótimo studio no Pelourinho][a_otimo] | Pelourinho | 4,69 (124) | 1 quarto, 2 camas | 940,00 | Studio bem avaliado |
+| [Apart. 401 com ar condicionado (centro histórico)][a_apt401] | Centro Histórico | 4,99 (137) | 1 quarto, 2 camas de casal | 1.534,00 | Avaliação altíssima |
+| [Aconchegante apartamento no centro histórico][a_aconchegante] | Centro Histórico | 4,87 (70) | 2 quartos, 3 camas | 1.967,00 | Espaço extra para a família |
 
 Os valores do Airbnb são os totais exibidos para **23–27/01/2027**, 3 hóspedes, em apartamentos inteiros. Conferir taxas de limpeza e serviço no checkout.
 
@@ -101,7 +103,7 @@ Resultados com o filtro de **piscina** aplicado no Airbnb, para **23–27/01/202
 - **Hotel 4 estrelas com piscina na Barra:** [Rede Andrade Barra Hotel][h_barra_andrade], 4 noites por R$ 1.500,00.
 - **Hotel 4 estrelas com piscina em Pituba:** [Rede Andrade Riviera Hotel][h_riviera], 4 noites por R$ 632,00 (mais econômico) ou [Marano][h_marano], R$ 1.248,00 (melhor avaliação).
 - **Hotel 5 estrelas com piscina:** [Fiesta Bahia Hotel][h_fiesta], em Pituba, 4 noites por R$ 1.372,00.
-- **Airbnb econômico no Centro:** [Ótimo studio no Pelourinho][a_otimo], 4 noites por R$ 960,00.
+- **Airbnb econômico no Centro:** [Apartamento para 3 perto da 1ª rua do Brasil][a_apt3_brasil], 4 noites por R$ 720,00.
 - **Airbnb com piscina em Pituba/Costa Azul:** [Apartamento perfeito pra você][a_perfeito], 4 noites por R$ 611,00.
 - **Airbnb com piscina na Barra:** [Apto. c/ vista p/ Mar em Cond. c/ Pisc. CAO0801][a_cao0801], 4 noites por R$ 1.429,00.
 
@@ -118,7 +120,7 @@ Resultados com o filtro de **piscina** aplicado no Airbnb, para **23–27/01/202
 
 ## Observações
 
-- Preços de hotéis atualizados em **06/12/2026**; opções sem disponibilidade nessa data foram removidas. Os valores do Airbnb permanecem da consulta de 29/10/2026 e podem variar.
+- Preços de hotéis e Airbnb atualizados em **06/12/2026**; opções sem disponibilidade nessa data foram removidas.
 - Alguns anúncios do Airbnb podem ter capacidade máxima para 2 hóspedes; confirme a aceitação de 3 hóspedes, incluindo a criança.
 - A região do Pelourinho concentra atrações históricas, restaurantes e transporte para outras áreas de Salvador.
 - A busca foi estendida para **Barra e Pituba**, incluindo hotéis 4–5 estrelas e apartamentos inteiros próximos à praia.
@@ -156,3 +158,8 @@ Resultados com o filtro de **piscina** aplicado no Airbnb, para **23–27/01/202
 [a_400m]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Apartamento%20400m%20Praia%20da%20Barra%20BLB1306&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&currency=BRL
 [a_cao0801]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=CAO0801%20Barra&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&currency=BRL
 [a_smart_farol]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Apartamento%209%20Smart%20Farol%20da%20Barra&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&currency=BRL
+[a_apt3_brasil]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Apartamento%20para%203%20perto%20da%201%C2%AA%20rua%20do%20Brasil&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&currency=BRL
+[a_recanto]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Recanto%20da%20Harmonia%20C%20hist%C3%B3rico&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&currency=BRL
+[a_lindissima]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Lind%C3%ADssima%20vista%20da%20Ba%C3%ADa%20Todos%20Santos%201202&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&currency=BRL
+[a_fonte_nova]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Apto%20Novo%20Pr%C3%B3x%20Fonte%20Nova%20e%20Hospital%20Sta%20Izabel&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&currency=BRL
+[a_apt401]: https://www.airbnb.com.br/s/Salvador--BA--Brasil/homes?q=Apart%20401%20centro%20hist%C3%B3rico&checkin=2027-01-23&checkout=2027-01-27&adults=2&children=1&room_types%5B%5D=Entire%20home%2Fapt&currency=BRL
